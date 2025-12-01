@@ -1,0 +1,33 @@
+<div class="container sticky-top">
+  <nav
+    class="navbar navbar-expand-lg shadow-sm rounded-bottom-3 p-3"
+    style="background-color: #e9ecef"
+  >
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">
+        <img
+          src="favicon.ico"
+          alt="Logo"
+          width="30"
+          height="30"
+          class="d-inline-block align-text-top"
+        />
+        Online Shop
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+      ></button>
+      <a routerLink="/cart" style="color: #000"
+        ><i class="bi bi-basket-fill fs-4 position-relative" role="button"
+          >@if (cartItems().length > 0) {<span
+            class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-bg-secondary"
+            >{{ cartItems().length }}</span
+          >}</i
+        ></a
+      >
+    </div>
+  </nav>
+</div>
